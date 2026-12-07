@@ -1,0 +1,15 @@
+{
+  "seed": 241,
+  "nodes": 8,
+  "periods": 65,
+  "train_end": 30,
+  "test_days": 10,
+  "inactive_fraction": 0.25,
+  "window": 20,
+  "covariance_window": 20,
+  "lgbm_estimators": 15,
+  "drift_days": 5,
+  "affected_nodes": 2,
+  "aggregate_noise_sd": 1000.0,
+  "regressors": ["LR", "LGBM"]
+}
